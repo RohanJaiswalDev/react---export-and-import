@@ -1,0 +1,1 @@
+import myGreet from './greet.js'
